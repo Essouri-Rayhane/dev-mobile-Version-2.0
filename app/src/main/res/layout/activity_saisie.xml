@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Symptom input -->
+        <EditText
+            android:id="@+id/etSymptome"
+            android:hint="Entrez un symptôme (ex: fièvre, toux)"
+            android:inputType="text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Bouton Diagnostic -->
+        <Button
+            android:id="@+id/btnDiagnostic"
+            android:text="Faire un diagnostic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#2196F3"
+            android:textColor="#FFFFFF" />
+
+        <!-- Taille input -->
+        <EditText
+            android:id="@+id/etTaille"
+            android:hint="Taille (m)"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Poids input -->
+        <EditText
+            android:id="@+id/etPoids"
+            android:hint="Poids (kg)"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Bouton IMC -->
+        <Button
+            android:id="@+id/btnImc"
+            android:text="Calculer IMC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF" />
+
+        <!-- TextView pour afficher le résultat -->
+        <TextView
+            android:id="@+id/tResultat"
+            android:text="Résultat affiché ici"
+            android:textSize="18sp"
+            android:textColor="#0D47A1"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:background="#E3F2FD" />
+
+    </LinearLayout>
+</ScrollView>

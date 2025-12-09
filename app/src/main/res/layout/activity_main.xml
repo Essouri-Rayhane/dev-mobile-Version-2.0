@@ -1,0 +1,123 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#2196F3"
+        android:title="Info Santé"
+        android:titleTextColor="#FFFFFF"/>
+
+    <!-- Contenu -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/toolbar"
+        android:padding="20dp">
+
+        <RelativeLayout
+            android:id="@+id/containerMain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Titre -->
+            <TextView
+                android:id="@+id/txtWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="30dp"
+                android:text="🩺   Bienvenue sur Info Santé !"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <!-- Logo -->
+            <ImageView
+                android:id="@+id/imgLogo"
+                android:layout_width="127dp"
+                android:layout_height="100dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/txtWelcome"
+                android:layout_marginBottom="20dp"
+                android:src="@drawable/img_1"
+                android:contentDescription="Logo Info Santé" />
+
+            <!-- Bouton Conseils -->
+            <Button
+                android:id="@+id/btnConseils"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/imgLogo"
+                android:layout_marginBottom="16dp"
+                android:text="Conseils Santé"
+                android:backgroundTint="#2196F3"/>
+
+            <!-- Bouton Contact -->
+            <Button
+                android:id="@+id/btnContact"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/btnConseils"
+                android:layout_marginBottom="16dp"
+                android:text="Contact"
+                android:backgroundTint="#2196F3"/>
+
+            <!-- RelativeLayout imbriqué -->
+            <RelativeLayout
+                android:id="@+id/btnContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/btnContact"
+                android:layout_marginTop="20dp">
+
+                <Button
+                    android:id="@+id/btnCollecte"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:text="Collecte de données"
+                    android:backgroundTint="#2196F3"
+                    android:layout_margin="20dp"/>
+                <Button
+                    android:id="@+id/btnDiabetes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Prédiction Diabète"
+                    android:layout_below="@id/btnCollecte"
+                    android:layout_marginTop="16dp"
+                    android:backgroundTint="#9C27B0"
+                    android:textColor="#FFFFFF"/>
+
+                <Button
+                    android:id="@+id/btnStartService"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/btnDiabetes"
+                    android:text="Démarrer Conseils Santé"
+                    android:layout_marginTop="16dp"
+                    android:backgroundTint="#4CAF50"/>
+
+                <Button
+                    android:id="@+id/btnStopService"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/btnStartService"
+                    android:text="Arrêter Conseils Santé"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="#F44336"/>
+
+
+
+
+            </RelativeLayout>
+
+
+
+        </RelativeLayout>
+    </ScrollView>
+
+</RelativeLayout>
